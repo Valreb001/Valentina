@@ -1,0 +1,72 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #1e1e2f;
+}
+
+.container {
+    background: white;
+    width: 380px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px #0005;
+}
+
+h2 {
+    text-align: center;
+}
+
+.password-box {
+    display: flex;
+    gap: 10px;
+}
+
+#password {
+    flex: 1;
+    padding: 12px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    background: #4f46e5;
+    color: white;
+}
+
+button:hover {
+    background: #3730a3;
+}
+
+.option {
+    margin: 15px 0;
+}
+
+input[type="range"] {
+    width: 100%;
+}
+
+.generate {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.strength {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+#strengthText {
+    color: red;
+}

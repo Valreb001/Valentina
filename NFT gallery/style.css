@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: #111827;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+}
+
+
+/* NFT GRID */
+.nft-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+
+/* NFT CARD */
+.nft-card {
+    background: #1f2937;
+    border-radius: 15px;
+    padding: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+
+.nft-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(255,255,255,0.2);
+}
+
+
+.nft-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+.nft-card h3 {
+    margin-bottom: 5px;
+}
+
+
+.price {
+    color: #22c55e;
+    font-weight: bold;
+}
+
+
+/* MODAL */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+
+    justify-content: center;
+    align-items: center;
+}
+
+
+.modal-content {
+    background: white;
+    color: black;
+    width: 90%;
+    max-width: 450px;
+    padding: 25px;
+    border-radius: 15px;
+    position: relative;
+}
+
+
+.modal-content img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+.close {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+.buy-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+
+.buy-btn:hover {
+    background: #1d4ed8;
+}
